@@ -1,0 +1,6 @@
+.claude
+__pycache__
+*.pyc
+*.pyo
+*.pyd*
+.claude/settings.local.json
